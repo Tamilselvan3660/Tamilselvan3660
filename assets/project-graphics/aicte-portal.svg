@@ -47,10 +47,15 @@
 
   <!-- Right Verification Shield / Seal -->
   <g transform="translate(535, 130)">
+    <circle cx="0" cy="0" r="62" fill="none" stroke="#222222" stroke-width="1" stroke-dasharray="4 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
+    </circle>
     <polygon points="0,-54 44,-34 44,14 0,56 -44,14 -44,-34" fill="#0B0B0B" stroke="url(#sealGrad)" stroke-width="1.8"/>
     <polygon points="0,-42 34,-26 34,10 0,44 -34,10 -34,-26" fill="none" stroke="#2D2D2D" stroke-width="1"/>
     <polyline points="-16,2 -4,14 18,-12" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter"/>
-    <circle cx="0" cy="-54" r="2.5" fill="#E5E4E2"/>
+    <circle cx="0" cy="-54" r="2.5" fill="#E5E4E2">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
   </g>
 </svg>
 

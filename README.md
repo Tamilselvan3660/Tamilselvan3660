@@ -40,6 +40,15 @@
     </a>
   </p>
 
+  <!-- QUICK NAVIGATION BAR -->
+  <p>
+    <a href="#01--engineering-profile"><img src="https://img.shields.io/badge/01-PROFILE-080808?style=flat-square&labelColor=141414" alt="Jump to Profile" /></a>
+    <a href="#02--technology-ecosystem"><img src="https://img.shields.io/badge/02-TECH_STACK-080808?style=flat-square&labelColor=141414" alt="Jump to Tech Stack" /></a>
+    <a href="#03--signature-project-showcase"><img src="https://img.shields.io/badge/03-PROJECTS-080808?style=flat-square&labelColor=141414" alt="Jump to Projects" /></a>
+    <a href="#04--github-analytics-dashboard"><img src="https://img.shields.io/badge/04-ANALYTICS-080808?style=flat-square&labelColor=141414" alt="Jump to Analytics" /></a>
+    <a href="#05--developer-activity--focus"><img src="https://img.shields.io/badge/05-ACTIVITY-080808?style=flat-square&labelColor=141414" alt="Jump to Activity" /></a>
+  </p>
+
 </div>
 
 <br />
@@ -53,6 +62,12 @@
 > *"I don't just write code. I architect, engineer and build complete technology products."*
 
 I am **Tamilselvan**, a Computer Science student and **Full-Stack Software Developer** focused on designing resilient backend architectures, clean user interfaces, and **AI-powered software systems**. My work bridges foundational software engineering—data structures, relational database design, and modular APIs—with emerging **Agentic AI and LLM orchestration**.
+
+<div align="center">
+  <img src="assets/engineering-architecture.svg" alt="Full-Stack and Agentic AI Engineering Architecture Blueprint" width="100%" />
+</div>
+
+<br />
 
 | Dimension | Engineering Focus |
 | :--- | :--- |
@@ -113,7 +128,7 @@ Technologies are organized by architectural layer, with a clear distinction betw
         <img src="https://img.shields.io/badge/Tailwind_CSS-141414?style=flat-square&logo=tailwindcss&logoColor=E5E4E2" alt="Tailwind CSS" />
       </td>
       <td>
-        <code>Design Systems &amp; UI Architecture</code>
+        <img src="https://img.shields.io/badge/UI_Architecture-080808?style=flat-square&logoColor=C0C0C0" alt="UI Architecture (Learning)" />
       </td>
     </tr>
     <tr>
@@ -140,7 +155,7 @@ Technologies are organized by architectural layer, with a clear distinction betw
     <tr>
       <td><strong>AI &amp; Agentic</strong></td>
       <td>
-        <code>AI-Assisted Product Workflows</code>
+        <img src="https://img.shields.io/badge/AI_Workflows-141414?style=flat-square&logoColor=E5E4E2" alt="AI Workflows" />
       </td>
       <td>
         <img src="https://img.shields.io/badge/Generative_AI-080808?style=flat-square&logo=openai&logoColor=C0C0C0" alt="Generative AI (Learning)" />
@@ -313,6 +328,27 @@ Technologies are organized by architectural layer, with a clear distinction betw
     </tr>
   </tbody>
 </table>
+
+<br />
+
+<div align="center">
+  <p>
+    <a href="https://github.com/Tamilselvan3660/civiclens-ai">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tamilselvan3660&repo=civiclens-ai&bg_color=080808&title_color=E5E4E2&text_color=C0C0C0&icon_color=FFFFFF&border_color=2E2E2E" alt="civiclens-ai Repository Card" width="49%" />
+    </a>
+    <a href="https://github.com/Tamilselvan3660/aicte-process-portal">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tamilselvan3660&repo=aicte-process-portal&bg_color=080808&title_color=E5E4E2&text_color=C0C0C0&icon_color=FFFFFF&border_color=2E2E2E" alt="aicte-process-portal Repository Card" width="49%" />
+    </a>
+  </p>
+  <p>
+    <a href="https://github.com/Tamilselvan3660/findora-ai">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tamilselvan3660&repo=findora-ai&bg_color=080808&title_color=E5E4E2&text_color=C0C0C0&icon_color=FFFFFF&border_color=2E2E2E" alt="findora-ai Repository Card" width="49%" />
+    </a>
+    <a href="https://github.com/Tamilselvan3660/emergency-response-network">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tamilselvan3660&repo=emergency-response-network&bg_color=080808&title_color=E5E4E2&text_color=C0C0C0&icon_color=FFFFFF&border_color=2E2E2E" alt="emergency-response-network Repository Card" width="49%" />
+    </a>
+  </p>
+</div>
 
 <br />
 
