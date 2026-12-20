@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Panel 05 — Contribution Activity">
+  <defs>
+    <linearGradient id="hBg5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#141414"/>
+      <stop offset="50%" stop-color="#1A1A1A"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </linearGradient>
+    <linearGradient id="hBev5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#555555"/>
+      <stop offset="50%" stop-color="#E5E4E2"/>
+      <stop offset="100%" stop-color="#555555"/>
+    </linearGradient>
+  </defs>
+  <polygon points="16,2 1198,2 1198,56 1184,70 2,70 2,16" fill="url(#hBg5)" stroke="url(#hBev5)" stroke-width="1.4"/>
+  <rect x="24" y="27" width="8" height="16" fill="#FFFFFF"/>
+  <text x="44" y="40" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="2.8" fill="#FFFFFF">PANEL 05 // CONTRIBUTION ACTIVITY</text>
+  <text x="970" y="40" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.6" fill="#888888">COMMIT GRAPH &amp; SNAKE ENGINE</text>
+</svg>

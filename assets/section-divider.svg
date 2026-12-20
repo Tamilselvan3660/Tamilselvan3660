@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-label="Chrome Architectural Divider">
+  <defs>
+    <linearGradient id="railM" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080808" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#3A3A3A"/>
+      <stop offset="50%" stop-color="#E5E4E2"/>
+      <stop offset="75%" stop-color="#3A3A3A"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanM" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="40" y1="14" x2="1160" y2="14" stroke="url(#railM)" stroke-width="1"/>
+  <rect x="-180" y="13" width="180" height="2" fill="url(#scanM)">
+    <animate attributeName="x" from="-180" to="1200" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <polygon points="600,5 609,14 600,23 591,14" fill="#141414" stroke="#E5E4E2" stroke-width="1.5"/>
+  <circle cx="600" cy="14" r="2.2" fill="#FFFFFF"/>
+</svg>
+
