@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260" role="img" aria-label="Tamilselvan3660 Developer Terminal">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0F18"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </linearGradient>
+    <style>
+      .cmd { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; fill: #00E5FF; font-weight: 600; }
+      .out { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; fill: #F5F7FA; }
+      .mut { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; fill: #8493A8; }
+      .blink { animation: cur 1s step-end infinite; }
+      @keyframes cur { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="598" height="258" rx="10" fill="url(#termBg)" stroke="#1D2B3D" stroke-width="1.2"/>
+  <rect x="1" y="1" width="598" height="34" rx="10" fill="#0D1420"/>
+  <line x1="1" y1="35" x2="599" y2="35" stroke="#182434" stroke-width="1"/>
+
+  <!-- Window Dots -->
+  <circle cx="22" cy="18" r="4.5" fill="#1F2D3D" stroke="#8493A8" stroke-width="1"/>
+  <circle cx="38" cy="18" r="4.5" fill="#1F2D3D" stroke="#C7D0DC" stroke-width="1"/>
+  <circle cx="54" cy="18" r="4.5" fill="#00E5FF" opacity="0.85"/>
+  <text x="76" y="22" class="mut">nexus@tamilselvan3660:~</text>
+
+  <!-- Terminal Lines -->
+  <text x="24" y="64" class="cmd">$ whoami</text>
+  <text x="24" y="83" class="out">Tamilselvan3660  (CS Student · Software Engineer)</text>
+
+  <text x="24" y="112" class="cmd">$ role</text>
+  <text x="24" y="131" class="out">Full-Stack Web &amp; API Developer</text>
+
+  <text x="24" y="160" class="cmd">$ mission</text>
+  <text x="24" y="179" class="out">Building intelligent, scalable software.</text>
+
+  <text x="24" y="208" class="cmd">$ status</text>
+  <text x="24" y="227" class="out">Always learning. Always engineering.</text>
+  <rect x="292" y="216" width="8" height="14" fill="#00E5FF" class="blink"/>
+</svg>

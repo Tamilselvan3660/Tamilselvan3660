@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" role="img" aria-label="FINDORA AI — Project Illustration">
+  <defs>
+    <linearGradient id="pBg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B111C"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </linearGradient>
+    <pattern id="pGrid1" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#101A28" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="598" height="218" rx="10" fill="url(#pBg1)" stroke="#1D2C3F" stroke-width="1.2"/>
+  <rect x="1" y="1" width="598" height="218" rx="10" fill="url(#pGrid1)" opacity="0.8"/>
+  <line x1="20" y1="1" x2="140" y2="1" stroke="#00E5FF" stroke-width="2"/>
+
+  <text x="24" y="34" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#00E5FF">01 // CAMPUS INTELLIGENCE</text>
+  <text x="24" y="72" font-family="'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="800" letter-spacing="4" fill="#F5F7FA">FINDORA AI</text>
+  <text x="24" y="96" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#8493A8">Multimodal Correlation &amp; Ownership Verification</text>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#C7D0DC">
+    <rect x="24" y="124" width="96" height="24" rx="4" fill="#0C1420" stroke="#263952"/><text x="34" y="140">TYPESCRIPT</text>
+    <rect x="128" y="124" width="90" height="24" rx="4" fill="#0C1420" stroke="#263952"/><text x="139" y="140">BLIND-MATCH</text>
+    <rect x="226" y="124" width="92" height="24" rx="4" fill="#0C1420" stroke="#263952"/><text x="238" y="140">BROADCAST</text>
+  </g>
+  <text x="24" y="192" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#00E5FF">github.com/VSBECIT/findora-ai →</text>
+
+  <!-- Radar / Correlation Graphic -->
+  <g transform="translate(495, 114)">
+    <circle cx="0" cy="0" r="56" fill="#060A11" stroke="#1C2C40" stroke-width="1"/>
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#1E3249" stroke-width="1" stroke-dasharray="3 4"/>
+    <line x1="0" y1="0" x2="0" y2="-54" stroke="#00E5FF" stroke-width="1.6">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="-22" cy="-16" r="3.5" fill="#00E5FF"/>
+    <circle cx="24" cy="18" r="3.5" fill="#F5F7FA"/>
+    <circle cx="0" cy="0" r="4.5" fill="#C7D0DC"/>
+  </g>
+</svg>

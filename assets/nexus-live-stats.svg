@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Live GitHub Intelligence for Tamilselvan3660">
+  <defs>
+    <linearGradient id="stBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A101A"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="238" rx="10" fill="url(#stBg)" stroke="#1C2B3D" stroke-width="1.2"/>
+  <line x1="20" y1="1" x2="180" y2="1" stroke="#00E5FF" stroke-width="2"/>
+
+  <text x="24" y="34" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.2" fill="#00E5FF">LIVE GITHUB INTELLIGENCE // TAMILSELVAN3660</text>
+  <text x="1176" y="34" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#8493A8">SYNCED 2026-12-20 UTC</text>
+  <line x1="24" y1="48" x2="1176" y2="48" stroke="#152030" stroke-width="1"/>
+
+  <!-- Left 4 Metric Tiles -->
+  <g transform="translate(24, 68)" font-family="ui-monospace, Menlo, Consolas, monospace">
+    <rect x="0" y="0" width="132" height="142" rx="8" fill="#070C14" stroke="#1B2A3C"/>
+    <text x="16" y="32" font-size="10.5" fill="#8493A8">PUBLIC REPOS</text>
+    <text x="16" y="88" font-size="34" font-weight="700" fill="#F5F7FA">17</text>
+    <text x="16" y="124" font-size="10" fill="#00E5FF">VERIFIED API</text>
+
+    <rect x="148" y="0" width="132" height="142" rx="8" fill="#070C14" stroke="#1B2A3C"/>
+    <text x="164" y="32" font-size="10.5" fill="#8493A8">TOTAL STARS</text>
+    <text x="164" y="88" font-size="34" font-weight="700" fill="#F5F7FA">2</text>
+    <text x="164" y="124" font-size="10" fill="#C7D0DC">GITHUB REPOS</text>
+
+    <rect x="296" y="0" width="132" height="142" rx="8" fill="#070C14" stroke="#1B2A3C"/>
+    <text x="312" y="32" font-size="10.5" fill="#8493A8">TOTAL FORKS</text>
+    <text x="312" y="88" font-size="34" font-weight="700" fill="#F5F7FA">0</text>
+    <text x="312" y="124" font-size="10" fill="#C7D0DC">OPEN SOURCE</text>
+
+    <rect x="444" y="0" width="132" height="142" rx="8" fill="#070C14" stroke="#1B2A3C"/>
+    <text x="460" y="32" font-size="10.5" fill="#8493A8">FOLLOWERS</text>
+    <text x="460" y="88" font-size="34" font-weight="700" fill="#F5F7FA">2</text>
+    <text x="460" y="124" font-size="10" fill="#00E5FF">COMMUNITY</text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="618" y1="68" x2="618" y2="210" stroke="#182434" stroke-width="1"/>
+
+  <!-- Right Language Distribution -->
+  <text x="640" y="64" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#C7D0DC">PRIMARY LANGUAGES (OWNED REPOS)</text>
+  <text x="640" y="84" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#F5F7FA">JavaScript</text><text x="1156" y="84" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#8493A8">4 repos (29%)</text><rect x="760" y="74" width="280" height="8" rx="4" fill="#101824"/><rect x="760" y="74" width="80" height="8" rx="4" fill="#00E5FF"/><text x="640" y="114" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#F5F7FA">TypeScript</text><text x="1156" y="114" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#8493A8">4 repos (29%)</text><rect x="760" y="104" width="280" height="8" rx="4" fill="#101824"/><rect x="760" y="104" width="80" height="8" rx="4" fill="#C7D0DC"/><text x="640" y="144" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#F5F7FA">HTML</text><text x="1156" y="144" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#8493A8">3 repos (21%)</text><rect x="760" y="134" width="280" height="8" rx="4" fill="#101824"/><rect x="760" y="134" width="60" height="8" rx="4" fill="#8493A8"/><text x="640" y="174" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#F5F7FA">Python</text><text x="1156" y="174" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#8493A8">2 repos (14%)</text><rect x="760" y="164" width="280" height="8" rx="4" fill="#101824"/><rect x="760" y="164" width="40" height="8" rx="4" fill="#4D647D"/><text x="640" y="204" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#F5F7FA">Java</text><text x="1156" y="204" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#8493A8">1 repos (7%)</text><rect x="760" y="194" width="280" height="8" rx="4" fill="#101824"/><rect x="760" y="194" width="20" height="8" rx="4" fill="#2E4057"/>
+</svg>

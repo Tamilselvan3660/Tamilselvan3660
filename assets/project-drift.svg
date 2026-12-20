@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" role="img" aria-label="Software Architecture Drift Detector — Project Illustration">
+  <defs>
+    <linearGradient id="pBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B111C"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </linearGradient>
+    <pattern id="pGrid2" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#101A28" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="598" height="218" rx="10" fill="url(#pBg2)" stroke="#1D2C3F" stroke-width="1.2"/>
+  <rect x="1" y="1" width="598" height="218" rx="10" fill="url(#pGrid2)" opacity="0.8"/>
+  <line x1="20" y1="1" x2="140" y2="1" stroke="#00E5FF" stroke-width="2"/>
+
+  <text x="24" y="34" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#00E5FF">02 // ARCHITECTURE ANALYSIS</text>
+  <text x="24" y="70" font-family="'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="800" letter-spacing="1.2" fill="#F5F7FA">DRIFT DETECTOR</text>
+  <text x="24" y="94" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" fill="#8493A8">Software Architecture Drift Detection in TypeScript</text>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#C7D0DC">
+    <rect x="24" y="124" width="96" height="24" rx="4" fill="#0C1420" stroke="#263952"/><text x="34" y="140">TYPESCRIPT</text>
+    <rect x="128" y="124" width="110" height="24" rx="4" fill="#0C1420" stroke="#263952"/><text x="139" y="140">BOUNDARY DIFF</text>
+  </g>
+  <text x="24" y="192" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#00E5FF">Tamilselvan3660/Software-Architecture-Drift-Detector →</text>
+
+  <!-- Layered Architecture Graph -->
+  <g transform="translate(445, 56)">
+    <rect x="0" y="0" width="120" height="24" rx="4" fill="#0C1420" stroke="#C7D0DC"/>
+    <rect x="0" y="42" width="120" height="24" rx="4" fill="#0C1420" stroke="#00E5FF"/>
+    <rect x="0" y="84" width="120" height="24" rx="4" fill="#0C1420" stroke="#263952"/>
+    <line x1="60" y1="24" x2="60" y2="42" stroke="#00E5FF" stroke-width="1.5"/>
+    <line x1="60" y1="66" x2="60" y2="84" stroke="#8493A8" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <circle cx="60" cy="54" r="3" fill="#00E5FF">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
