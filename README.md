@@ -217,8 +217,6 @@
   <img src="assets/panel-activity-header.svg" alt="Panel 05 — Contribution Activity" width="100%" />
   <br /><br />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tamilselvan3660&theme=github_dark" alt="GitHub Contribution Graph" width="96%" />
-  <br /><br />
-  <img src="https://raw.githubusercontent.com/Tamilselvan3660/Tamilselvan3660/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
 </div>
 
 <br />
